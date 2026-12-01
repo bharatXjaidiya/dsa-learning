@@ -8,11 +8,12 @@ for (let i = 0; i < n - 1; i++) {
             min = j;
         }
     }
-    if (i != min) {
-        let temp = arr[i];
-        arr[i] = arr[min];
-        arr[min] = temp;
+    if(i != min){
+        
     }
+    let temp = arr[i];
+    arr[i] = arr[min];
+    arr[min] = temp;
 }
 
 console.log(arr)
